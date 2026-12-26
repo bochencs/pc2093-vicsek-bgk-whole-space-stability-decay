@@ -1,0 +1,1 @@
+54 cases, max scaled eigenvalue and projector errors [0.49060358 0.87106231]

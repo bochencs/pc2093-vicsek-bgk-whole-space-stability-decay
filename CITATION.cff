@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this proof or repository, please cite it as below."
+title: "Global Vicsek-BGK stability and sharp whole-space decay below the alignment threshold (PC-2093)"
+type: software
+authors:
+  - family-names: "Chen"
+    given-names: "Bo"
+    affiliation: "University of Hong Kong"
+date-released: "2026-12-26"
+repository-code: "https://github.com/bochencs/pc2093-vicsek-bgk-whole-space-stability-decay"
